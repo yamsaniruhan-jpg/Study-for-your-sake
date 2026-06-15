@@ -1,0 +1,6 @@
+{
+  "name": "Adaptive Socratic Learning Engine",
+  "description": "An interactive educational workspace based on Socratic tutoring loops offering gamification mechanics, mood-based adaptive intake challenges, and multi-domain courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
